@@ -1,0 +1,17 @@
+[project]
+name = "enterprise-rag-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Faiz Rabbani", email = "faizrabbani.035@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+enterprise-rag-assistant = "enterprise_rag_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"

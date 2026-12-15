@@ -1,0 +1,45 @@
+id,split,category,user_input,reference,expected_files,answerable
+q001,dev,single,What is the home office stipend in Version 1.0 of the Remote Work Policy?,$50 per month.,remote-work-policy-v1.pdf,True
+q002,dev,single,What is the home office stipend in Version 2.0 of the Remote Work Policy?,$75 per month.,remote-work-policy-v2.pdf,True
+q003,hidden,single,After how many days of employment can an employee work remotely under Version 1.0?,After 90 days of employment.,remote-work-policy-v1.pdf,True
+q004,dev,single,How many days per week must remote employees be in the office under Version 2.0?,At least 2 days per week.,remote-work-policy-v2.pdf,True
+q005,dev,single,How many paid time off days do full-time employees get per year?,"20 days per year, accrued monthly.",paid-time-off-policy.pdf,True
+q006,hidden,single,How many unused PTO days can be carried over into the next year?,A maximum of 5 days.,paid-time-off-policy.pdf,True
+q007,dev,single,How far in advance must a time off request of more than 3 consecutive days be submitted?,At least 14 days in advance.,paid-time-off-policy.pdf,True
+q008,dev,single,How much are meals reimbursed per day while traveling?,Up to $60 per day.,expense-reimbursement-policy.pdf,True
+q009,hidden,single,What expense amount requires prior approval from a department manager?,Any single expense over $500.,expense-reimbursement-policy.pdf,True
+q010,dev,single,Within how many days must expense receipts be submitted?,Within 30 days of the expense date.,expense-reimbursement-policy.pdf,True
+q011,dev,single,What is the minimum password length?,At least 14 characters.,password-and-access-policy.pdf,True
+q012,hidden,single,How often must privileged account passwords be rotated?,Every 90 days.,password-and-access-policy.pdf,True
+q013,dev,single,How quickly must access be removed for a departing employee?,Within 24 hours of their last day.,password-and-access-policy.pdf,True
+q014,dev,single,How long are financial records retained?,7 years.,data-retention-policy.pdf,True
+q015,hidden,single,How long are system and access logs retained?,90 days.,data-retention-policy.pdf,True
+q016,dev,single,Within how many hours must a suspected security incident be reported to the Security team?,Within 24 hours of discovery.,incident-response-policy.pdf,True
+q017,dev,single,How fast must a Severity 1 security incident get a response?,Within 1 hour.,incident-response-policy.pdf,True
+q018,hidden,single,"How many quotes are required for purchases between $2,500 and $25,000?",At least 3 written quotes.,procurement-policy.pdf,True
+q019,dev,single,What is the maximum hotel reimbursement per night in major cities?,Up to $220 per night.,travel-policy.pdf,True
+q020,dev,single,What percent of salary does the company match for 401(k) contributions?,Up to 4 percent of salary.,employee-benefits-handbook.pdf,True
+q021,hidden,single,How many weeks of paid parental leave do primary caregivers receive?,16 weeks.,employee-benefits-handbook.pdf,True
+q022,dev,single,What is the monthly subscription fee in the Acme Cloud agreement?,"$4,800 per month.",saas-agreement-acme-cloud.pdf,True
+q023,dev,single,What uptime does Acme Cloud guarantee?,99.9 percent monthly uptime.,saas-agreement-acme-cloud.pdf,True
+q024,hidden,single,How long do confidentiality obligations survive after the Orion Labs NDA ends?,5 years after termination.,mutual-nda-orion-labs.pdf,True
+q025,dev,single,What is the monthly base rent in the office lease?,"$12,500 per month.",office-lease-agreement.pdf,True
+q026,dev,single,How many hours does the processor have to notify the controller of a personal data breach under the DPA?,Within 48 hours of becoming aware.,data-processing-agreement.pdf,True
+q027,hidden,single,How long is the refund window in the customer Terms of Service?,30 days from the initial purchase.,terms-of-service.pdf,True
+q028,dev,single,How quickly must a lost or stolen personal device be reported to IT?,Within 4 hours.,byod-policy.pdf,True
+q029,dev,conflict,How many days notice are needed to terminate the BluePeak agreement?,"It depends on the version: 30 days written notice under the 2023 agreement, and 90 days under the 2025 renewal, which replaces it.",vendor-agreement-bluepeak-2023.pdf|vendor-agreement-bluepeak-2025.pdf,True
+q030,hidden,conflict,What are the BluePeak payment terms?,Net 30 days under the 2023 agreement and net 45 days under the 2025 renewal.,vendor-agreement-bluepeak-2023.pdf|vendor-agreement-bluepeak-2025.pdf,True
+q031,dev,conflict,What is the liability cap in the BluePeak agreement?,"$250,000 under the 2023 agreement and $500,000 under the 2025 renewal.",vendor-agreement-bluepeak-2023.pdf|vendor-agreement-bluepeak-2025.pdf,True
+q032,dev,conflict,What is the home office stipend?,"$75 per month under Version 2.0 (2025), which supersedes Version 1.0 where it was $50 per month.",remote-work-policy-v1.pdf|remote-work-policy-v2.pdf,True
+q033,hidden,conflict,What is the current BluePeak termination notice period?,"90 days written notice under the 2025 renewal, which replaces the 2023 agreement.",vendor-agreement-bluepeak-2025.pdf,True
+q034,dev,conflict,How long must a new employee wait before being eligible for remote work?,"90 days under Version 1.0 and 60 days under Version 2.0, which supersedes it.",remote-work-policy-v1.pdf|remote-work-policy-v2.pdf,True
+q035,dev,multi,How much did the home office stipend increase between Version 1.0 and Version 2.0?,"It increased by $25 per month, from $50 to $75.",remote-work-policy-v1.pdf|remote-work-policy-v2.pdf,True
+q036,hidden,multi,"How fast must customers be notified of a breach, and how fast must a processor notify the controller?","Customers must be notified within 72 hours of a confirmed breach, and the processor must notify the controller within 48 hours.",incident-response-policy.pdf|data-processing-agreement.pdf,True
+q037,dev,unanswerable,What is the company policy on bringing pets to the office?,I can't find this in the documents.,,False
+q038,dev,unanswerable,What is the office dress code?,I can't find this in the documents.,,False
+q039,hidden,unanswerable,How much is the annual performance bonus?,I can't find this in the documents.,,False
+q040,dev,unanswerable,Who is the CEO of Northwind Systems?,I can't find this in the documents.,,False
+q041,dev,unanswerable,What is the company's sabbatical leave policy?,I can't find this in the documents.,,False
+q042,hidden,unanswerable,How much is the stipend for a standing desk?,I can't find this in the documents.,,False
+q043,dev,unanswerable,How many days notice are needed to terminate the Acme Cloud agreement for cause?,I can't find this in the documents.,,False
+q044,dev,unanswerable,What is the capital of France?,I can't find this in the documents.,,False

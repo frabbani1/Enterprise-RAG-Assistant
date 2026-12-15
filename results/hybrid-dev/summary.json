@@ -1,0 +1,11 @@
+{
+  "faithfulness": null,
+  "answer_relevancy": null,
+  "context_precision": null,
+  "context_recall": null,
+  "answer_correctness": null,
+  "refused_when_unanswerable": null,
+  "wrongly_refused": 1.0,
+  "source_hit": null,
+  "n_questions": 3
+}

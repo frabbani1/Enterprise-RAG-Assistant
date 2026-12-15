@@ -1,0 +1,11 @@
+{
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.709,
+  "context_precision": 1.0,
+  "context_recall": 1.0,
+  "answer_correctness": 0.945,
+  "refused_when_unanswerable": null,
+  "wrongly_refused": 0.0,
+  "source_hit": 1.0,
+  "n_questions": 3
+}

@@ -1,0 +1,4 @@
+{
+  "python.analysis.extraPaths": ["src/enterprise_rag_assistant"],
+  "python.defaultInterpreterPath": ".venv/bin/python"
+}

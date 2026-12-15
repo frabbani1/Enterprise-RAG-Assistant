@@ -1,0 +1,11 @@
+{
+  "run_name": "hybrid_rerank_strict",
+  "chunk_size": 512,
+  "chunk_overlap": 64,
+  "retrieve_k": 5,
+  "hybrid": true,
+  "reranker": true,
+  "prompt_version": "strict",
+  "chat_model": "qwen/qwen3.8-27b",
+  "embed_model": "gemini-embedding-2"
+}
